@@ -88,18 +88,50 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 ## Projets publics à découvrir
 
-| Projet | Description | Technologies |
-|:--|:--|:--|
-| [**Quizzeo**](https://github.com/Ridder-OPS/Projet_Web-Quizzeo) | Plateforme web de création et de gestion de quiz avec plusieurs rôles utilisateurs | PHP, MySQL, MVC |
-| [**TechSud — Cybersécurité**](https://github.com/Ridder-OPS/Projet_Cybersecurite-TechSud) | Audit et sécurisation d'une machine Linux, avec automatisation de contrôles | Linux, Python, SSH, UFW |
-| [**Les Ruines d'Itzamna**](https://github.com/Ridder-OPS/Projet_Unity-Ruines-de-Itzamna) | Jeu d'aventure 3D en équipe : exploration, pièges, ennemis et objets à collecter | Unity, C# |
-| [**Reversed Tower Defense**](https://github.com/Ridder-OPS/Projet_Unity_3D-Reversed_Tower_Defense) | Jeu 3D dans lequel le joueur évite des tourelles pour atteindre la sortie | Unity, C# |
+<table>
+  <tr>
+<td width="50%" valign="top" align="center">
+  <img src="https://skillicons.dev/icons?i=php,mysql" height="48" alt="PHP et MySQL" />
+  <h3>Quizzeo</h3>
+  <sub>Développement web · Projet collectif</sub>
+  <p>Plateforme web de création et de gestion de quiz, avec comptes utilisateurs, rôles et suivi des résultats.</p>
+  <p><strong>PHP · MySQL · MVC</strong></p>
+  <p><a href="https://github.com/Ridder-OPS/Projet_Web-Quizzeo"><strong>Découvrir le projet</strong></a></p>
+</td>
+<td width="50%" valign="top" align="center">
+  <img src="https://skillicons.dev/icons?i=linux,python" height="48" alt="Linux et Python" />
+  <h3>TechSud — Cybersécurité</h3>
+  <sub>Cybersécurité · Projet collectif</sub>
+  <p>Audit et durcissement d’une machine Linux, avec un script Python automatisant les contrôles de sécurité.</p>
+  <p><strong>Linux · Python · SSH · UFW</strong></p>
+  <p><a href="https://github.com/Ridder-OPS/Projet_Cybersecurite-TechSud"><strong>Découvrir le projet</strong></a></p>
+</td>
+  </tr>
+  <tr>
+<td width="50%" valign="top" align="center">
+  <img src="https://skillicons.dev/icons?i=unity,cs" height="48" alt="Unity et C#" />
+  <h3>Les Ruines d’Itzamna</h3>
+  <sub>Jeu vidéo 3D · Projet collectif</sub>
+  <p>Jeu d’aventure 3D : exploration, ennemis, pièges, collectibles et recherche d’un artefact.</p>
+  <p><strong>Unity · C#</strong></p>
+  <p><a href="https://github.com/Ridder-OPS/Projet_Unity-Ruines-de-Itzamna"><strong>Découvrir le projet</strong></a></p>
+</td>
+<td width="50%" valign="top" align="center">
+  <img src="https://skillicons.dev/icons?i=unity,cs" height="48" alt="Unity et C#" />
+  <h3>Reversed Tower Defense</h3>
+  <sub>Jeu vidéo 3D</sub>
+  <p>Concept original de jeu 3D : récupérer cinq pièces, éviter les tourelles et atteindre la sortie avant la fin du timer.</p>
+  <p><strong>Unity · C#</strong></p>
+  <p><a href="https://github.com/Ridder-OPS/Projet_Unity_3D-Reversed_Tower_Defense"><strong>Découvrir le projet</strong></a></p>
+</td>
+  </tr>
+</table>
 
 ## Statistiques GitHub
 
 <div align="center">
 
-[![Dépôts publics](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRidder-OPS&query=%24.public_repos&label=D%C3%A9p%C3%B4ts%20publics%20%E2%86%97&style=for-the-badge&logo=github&color=0969DA)](https://github.com/Ridder-OPS?tab=repositories)
+[![Dépôts publics](https://img.shields.io/badge/D%C3%A9p%C3%B4ts%20publics%20%E2%86%97-5-0969DA?style=for-the-badge&logo=github)](https://github.com/Ridder-OPS?tab=repositories)
 [![Abonnés GitHub](https://img.shields.io/github/followers/Ridder-OPS?label=Abonn%C3%A9s%20%E2%86%97&style=for-the-badge&logo=github&color=238636)](https://github.com/Ridder-OPS?tab=followers)
 
 [**Voir mon activité et mes contributions sur GitHub**](https://github.com/Ridder-OPS)
