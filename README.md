@@ -88,19 +88,17 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 ## Projets publics à découvrir
 
-<table>
+<table align="center">
   <tr>
 <td width="50%" valign="top" align="center">
-  <img src="https://skillicons.dev/icons?i=php,mysql" height="48" alt="PHP et MySQL" />
-  <h3>Quizzeo</h3>
+  <h3 align="center">🌐 Quizzeo</h3>
   <sub>Développement web · Projet collectif</sub>
   <p>Plateforme web de création et de gestion de quiz, avec comptes utilisateurs, rôles et suivi des résultats.</p>
   <p><strong>PHP · MySQL · MVC</strong></p>
   <p><a href="https://github.com/Ridder-OPS/Projet_Web-Quizzeo"><strong>Découvrir le projet</strong></a></p>
 </td>
 <td width="50%" valign="top" align="center">
-  <img src="https://skillicons.dev/icons?i=linux,python" height="48" alt="Linux et Python" />
-  <h3>TechSud — Cybersécurité</h3>
+  <h3 align="center">🛡️ TechSud — Cybersécurité</h3>
   <sub>Cybersécurité · Projet collectif</sub>
   <p>Audit et durcissement d’une machine Linux, avec un script Python automatisant les contrôles de sécurité.</p>
   <p><strong>Linux · Python · SSH · UFW</strong></p>
@@ -109,18 +107,16 @@ J'apprends par la pratique : création d'applications web, développement d'API,
   </tr>
   <tr>
 <td width="50%" valign="top" align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs" height="48" alt="Unity et C#" />
-  <h3>Les Ruines d’Itzamna</h3>
+  <h3 align="center">🎮 Les Ruines d’Itzamna</h3>
   <sub>Jeu vidéo 3D · Projet collectif</sub>
   <p>Jeu d’aventure 3D : exploration, ennemis, pièges, collectibles et recherche d’un artefact.</p>
   <p><strong>Unity · C#</strong></p>
   <p><a href="https://github.com/Ridder-OPS/Projet_Unity-Ruines-de-Itzamna"><strong>Découvrir le projet</strong></a></p>
 </td>
 <td width="50%" valign="top" align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs" height="48" alt="Unity et C#" />
-  <h3>Reversed Tower Defense</h3>
+  <h3 align="center">🎮 Reversed Tower Defense</h3>
   <sub>Jeu vidéo 3D</sub>
-  <p>Concept original de jeu 3D : récupérer cinq pièces, éviter les tourelles et atteindre la sortie avant la fin du timer.</p>
+  <p>Jeu 3D au concept original : collecter cinq pièces, éviter les tourelles et rejoindre la sortie à temps.</p>
   <p><strong>Unity · C#</strong></p>
   <p><a href="https://github.com/Ridder-OPS/Projet_Unity_3D-Reversed_Tower_Defense"><strong>Découvrir le projet</strong></a></p>
 </td>
