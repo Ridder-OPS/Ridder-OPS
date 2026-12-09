@@ -9,6 +9,9 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Ridder--OPS-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ridder-OPS)
 ![Localisation](https://img.shields.io/badge/Bordeaux-France-0969DA?style=flat-square)
 ![Formation](https://img.shields.io/badge/IPSSI-B2%20Informatique-238636?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Quentin%20Godebert-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/quentingodebert/)
+
+![Recherche de stage](https://img.shields.io/badge/Stage-Disponible%20d%C3%A8s%20le%205%20mai%202027-238636?style=flat-square)
 
 </div>
 
@@ -21,6 +24,8 @@ Je suis étudiant en **B2 Informatique à l'IPSSI Bordeaux**, avec un intérêt 
 J'apprends par la pratique : création d'applications web, développement d'API, programmation orientée objet, automatisation avec Python et Bash, administration de systèmes et virtualisation. Mes connaissances en cybersécurité complètent ce parcours.
 
 **Mon objectif :** poursuivre en B3 Développement & IA, puis me spécialiser en intelligence artificielle et Big Data.
+
+**Recherche de stage :** à partir du 5 mai 2027, pour une durée minimale de 4 mois, dans le développement informatique.
 
 ## Technologies & outils
 
@@ -58,12 +63,14 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 <sub>Introduction to Cybersecurity &nbsp;•&nbsp; Linux Unhatched</sub>
 
-</div>
+**ANSSI & CNIL**
 
-| Organisme | Certification / formation validée |
-|:--|:--|
-| ANSSI | SecNumacadémie |
-| CNIL | L'Atelier RGPD |
+[![ANSSI - SecNumacadémie](https://img.shields.io/badge/ANSSI-SecNumacad%C3%A9mie-173B66?style=for-the-badge)](https://secnumacademie.gouv.fr/)
+[![CNIL - L'Atelier RGPD](https://img.shields.io/badge/CNIL-L%27Atelier%20RGPD-0063A6?style=for-the-badge)](https://atelier-rgpd.cnil.fr/)
+
+<sub>Formations validées en cybersécurité et protection des données.</sub>
+
+</div>
 
 ## Projets publics à découvrir
 
@@ -78,10 +85,10 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ridder-OPS&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="Statistiques GitHub de Ridder-OPS" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ridder-OPS&layout=compact&theme=tokyonight&hide_border=true&locale=fr" alt="Langages les plus utilisés sur GitHub" />
+[![Dépôts publics](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRidder-OPS&query=%24.public_repos&label=D%C3%A9p%C3%B4ts%20publics&style=for-the-badge&logo=github&color=0969DA)](https://github.com/Ridder-OPS?tab=repositories)
+[![Abonnés GitHub](https://img.shields.io/github/followers/Ridder-OPS?label=Abonn%C3%A9s&style=for-the-badge&logo=github&color=238636)](https://github.com/Ridder-OPS?tab=followers)
 
-<sub>Les statistiques sont générées automatiquement à partir des dépôts GitHub publics.</sub>
+[**Voir mon activité et mes contributions sur GitHub**](https://github.com/Ridder-OPS)
 
 </div>
 
