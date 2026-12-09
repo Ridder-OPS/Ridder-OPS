@@ -55,14 +55,14 @@ J'apprends par la pratique : création d'applications web, développement d'API,
   <sub>Développement web · Projet collectif</sub>
   <p>Plateforme web de création et de gestion de quiz, avec comptes utilisateurs, rôles et suivi des résultats.</p>
   <p><strong>PHP · MySQL · MVC</strong></p>
-  <p><a href="https://github.com/Ridder-OPS/Projet_Web-Quizzeo"><strong>Découvrir le projet</strong></a></p>
+  <p><a href="https://github.com/Ridder-OPS/Projet_Web-Quizzeo"><strong>Voir Quizzeo</strong></a></p>
 </td>
 <td width="50%" valign="top" align="center">
   <h3 align="center">🛡️ TechSud — Cybersécurité</h3>
   <sub>Cybersécurité · Projet collectif</sub>
   <p>Audit et durcissement d’une machine Linux, avec un script Python automatisant les contrôles de sécurité.</p>
   <p><strong>Linux · Python · SSH · UFW</strong></p>
-  <p><a href="https://github.com/Ridder-OPS/Projet_Cybersecurite-TechSud"><strong>Découvrir le projet</strong></a></p>
+  <p><a href="https://github.com/Ridder-OPS/Projet_Cybersecurite-TechSud"><strong>Voir TechSud</strong></a></p>
 </td>
   </tr>
   <tr>
@@ -71,14 +71,14 @@ J'apprends par la pratique : création d'applications web, développement d'API,
   <sub>Jeu vidéo 3D · Projet collectif</sub>
   <p>Jeu d’aventure 3D : exploration, ennemis, pièges, collectibles et recherche d’un artefact.</p>
   <p><strong>Unity · C#</strong></p>
-  <p><a href="https://github.com/Ridder-OPS/Projet_Unity-Ruines-de-Itzamna"><strong>Découvrir le projet</strong></a></p>
+  <p><a href="https://github.com/Ridder-OPS/Projet_Unity-Ruines-de-Itzamna"><strong>Voir Les Ruines d’Itzamna</strong></a></p>
 </td>
 <td width="50%" valign="top" align="center">
   <h3 align="center">🎮 Reversed Tower Defense</h3>
   <sub>Jeu vidéo 3D</sub>
   <p>Jeu 3D au concept original : collecter cinq pièces, éviter les tourelles et rejoindre la sortie à temps.</p>
   <p><strong>Unity · C#</strong></p>
-  <p><a href="https://github.com/Ridder-OPS/Projet_Unity_3D-Reversed_Tower_Defense"><strong>Découvrir le projet</strong></a></p>
+  <p><a href="https://github.com/Ridder-OPS/Projet_Unity_3D-Reversed_Tower_Defense"><strong>Voir Reversed Tower Defense</strong></a></p>
 </td>
   </tr>
 </table>
@@ -111,7 +111,7 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 ## Parcours
 
-| | Période | Formation & objectifs |
+| État | Période | Formation & objectifs |
 |:--:|:--|:--|
 | ✓ | **2025 – 2026** | **B1 Informatique — IPSSI Bordeaux**<br />Fondamentaux du développement, des systèmes, des réseaux et de la cybersécurité.<br /><sub>Année terminée</sub> |
 | ● | **2026 – 2027** | **B2 Informatique — IPSSI Bordeaux**<br />Développement web, API, programmation orientée objet, virtualisation et automatisation.<br /><sub>En cours</sub> |
@@ -132,6 +132,8 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 <sub>Introduction to Cybersecurity &nbsp;•&nbsp; Linux Unhatched</sub>
 
+<p><sub>────────────</sub></p>
+
 **ANSSI & CNIL**
 
 [![ANSSI - SecNumacadémie](https://img.shields.io/badge/ANSSI-SecNumacad%C3%A9mie%20%E2%86%97-173B66?style=for-the-badge)](https://secnumacademie.gouv.fr/)
@@ -146,7 +148,7 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 <div align="center">
 
 [![Dépôts publics](https://img.shields.io/badge/D%C3%A9p%C3%B4ts%20publics%20%E2%86%97-5-0969DA?style=for-the-badge&logo=github)](https://github.com/Ridder-OPS?tab=repositories)
-[![Abonnés GitHub](https://img.shields.io/github/followers/Ridder-OPS?label=Abonn%C3%A9s%20%E2%86%97&style=for-the-badge&logo=github&color=238636)](https://github.com/Ridder-OPS?tab=followers)
+[![Abonnés GitHub](https://img.shields.io/github/followers/Ridder-OPS?label=Abonn%C3%A9s%20%E2%86%97&style=for-the-badge&logo=github&color=0969DA)](https://github.com/Ridder-OPS?tab=followers)
 
 [**Voir mon activité et mes contributions sur GitHub**](https://github.com/Ridder-OPS)
 
@@ -158,6 +160,6 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 ### Toujours en train d'apprendre, de construire et d'expérimenter.
 
-[**Voir tous mes dépôts GitHub**](https://github.com/Ridder-OPS?tab=repositories)
+[**Consulter mes CV et me contacter**](#recherche-de-stage--2027) · [**Voir tous mes dépôts GitHub**](https://github.com/Ridder-OPS?tab=repositories)
 
 </div>
