@@ -14,6 +14,8 @@
 
 ![Recherche de stage — Open to work](https://img.shields.io/badge/OPEN%20TO%20WORK-RECHERCHE%20DE%20STAGE-238636?style=for-the-badge)
 
+**[Stage](#recherche-de-stage--2027) · [À propos](#à-propos-de-moi) · [Projets](#projets-publics-à-découvrir) · [Compétences](#technologies--outils) · [Certifications](#certifications) · [Statistiques](#statistiques-github)**
+
 </div>
 
 ---
