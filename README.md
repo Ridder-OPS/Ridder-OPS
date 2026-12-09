@@ -29,7 +29,7 @@
 >
 > **Localisation :** Bordeaux et alentours, ouvert aux opportunités en télétravail.
 >
-> [**Me contacter sur LinkedIn ↗**](https://www.linkedin.com/in/quentingodebert/) · [**Découvrir mes projets ↗**](#projets-publics-à-découvrir)
+> [**Me contacter sur LinkedIn**](https://www.linkedin.com/in/quentingodebert/) · [**Découvrir mes projets**](#projets-publics-à-découvrir)
 
 ## À propos de moi
 
@@ -88,10 +88,10 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 | Projet | Description | Technologies |
 |:--|:--|:--|
-| [**Quizzeo ↗**](https://github.com/Ridder-OPS/Projet_Web-Quizzeo) | Plateforme web de création et de gestion de quiz avec plusieurs rôles utilisateurs | PHP, MySQL, MVC |
-| [**TechSud — Cybersécurité ↗**](https://github.com/Ridder-OPS/Projet_Cybersecurite-TechSud) | Audit et sécurisation d'une machine Linux, avec automatisation de contrôles | Linux, Python, SSH, UFW |
-| [**Les Ruines d'Itzamna ↗**](https://github.com/Ridder-OPS/Projet_Unity-Ruines-de-Itzamna) | Jeu d'aventure 3D en équipe : exploration, pièges, ennemis et objets à collecter | Unity, C# |
-| [**Reversed Tower Defense ↗**](https://github.com/Ridder-OPS/Projet_Unity_3D-Reversed_Tower_Defense) | Jeu 3D dans lequel le joueur évite des tourelles pour atteindre la sortie | Unity, C# |
+| [**Quizzeo**](https://github.com/Ridder-OPS/Projet_Web-Quizzeo) | Plateforme web de création et de gestion de quiz avec plusieurs rôles utilisateurs | PHP, MySQL, MVC |
+| [**TechSud — Cybersécurité**](https://github.com/Ridder-OPS/Projet_Cybersecurite-TechSud) | Audit et sécurisation d'une machine Linux, avec automatisation de contrôles | Linux, Python, SSH, UFW |
+| [**Les Ruines d'Itzamna**](https://github.com/Ridder-OPS/Projet_Unity-Ruines-de-Itzamna) | Jeu d'aventure 3D en équipe : exploration, pièges, ennemis et objets à collecter | Unity, C# |
+| [**Reversed Tower Defense**](https://github.com/Ridder-OPS/Projet_Unity_3D-Reversed_Tower_Defense) | Jeu 3D dans lequel le joueur évite des tourelles pour atteindre la sortie | Unity, C# |
 
 ## Statistiques GitHub
 
@@ -100,7 +100,7 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 [![Dépôts publics](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRidder-OPS&query=%24.public_repos&label=D%C3%A9p%C3%B4ts%20publics%20%E2%86%97&style=for-the-badge&logo=github&color=0969DA)](https://github.com/Ridder-OPS?tab=repositories)
 [![Abonnés GitHub](https://img.shields.io/github/followers/Ridder-OPS?label=Abonn%C3%A9s%20%E2%86%97&style=for-the-badge&logo=github&color=238636)](https://github.com/Ridder-OPS?tab=followers)
 
-[**Voir mon activité et mes contributions sur GitHub ↗**](https://github.com/Ridder-OPS)
+[**Voir mon activité et mes contributions sur GitHub**](https://github.com/Ridder-OPS)
 
 </div>
 
@@ -110,6 +110,6 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 ### Toujours en train d'apprendre, de construire et d'expérimenter.
 
-[**Voir tous mes dépôts GitHub ↗**](https://github.com/Ridder-OPS?tab=repositories)
+[**Voir tous mes dépôts GitHub**](https://github.com/Ridder-OPS?tab=repositories)
 
 </div>
