@@ -12,11 +12,24 @@
 ![Localisation](https://img.shields.io/badge/Bordeaux-France-6E7781?style=flat-square)
 ![Formation](https://img.shields.io/badge/IPSSI-B2%20Informatique-6E7781?style=flat-square)
 
-![Recherche de stage](https://img.shields.io/badge/Stage-Disponible%20d%C3%A8s%20le%205%20mai%202027-238636?style=flat-square)
+![Recherche de stage — Open to work](https://img.shields.io/badge/OPEN%20TO%20WORK-RECHERCHE%20DE%20STAGE-238636?style=for-the-badge)
 
 </div>
 
 ---
+
+## Recherche de stage — 2027
+
+> [!TIP]
+> **Disponible dès le 5 mai 2027 · 4 mois minimum**
+>
+> Je recherche un stage en développement informatique pour mettre mes compétences en pratique, contribuer à des projets concrets et progresser au sein d'une équipe technique.
+>
+> **Domaines recherchés :** développement web et logiciel, API, Python, automatisation et projets liés à l'IA.
+>
+> **Localisation :** Bordeaux et alentours, ouvert aux opportunités en télétravail.
+>
+> [**Me contacter sur LinkedIn ↗**](https://www.linkedin.com/in/quentingodebert/) · [**Découvrir mes projets ↗**](#projets-publics-à-découvrir)
 
 ## À propos de moi
 
@@ -25,8 +38,6 @@ Je suis étudiant en **B2 Informatique à l'IPSSI Bordeaux**, avec un intérêt 
 J'apprends par la pratique : création d'applications web, développement d'API, programmation orientée objet, automatisation avec Python et Bash, administration de systèmes et virtualisation. Mes connaissances en cybersécurité complètent ce parcours.
 
 **Mon objectif :** poursuivre en B3 Développement & IA, puis me spécialiser en intelligence artificielle et Big Data.
-
-**Recherche de stage :** à partir du 5 mai 2027, pour une durée minimale de 4 mois, dans le développement informatique.
 
 ## Technologies & outils
 
