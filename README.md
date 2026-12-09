@@ -14,7 +14,7 @@
 
 ![Recherche de stage — Open to work](https://img.shields.io/badge/OPEN%20TO%20WORK-RECHERCHE%20DE%20STAGE-238636?style=for-the-badge)
 
-**[Stage](#recherche-de-stage--2027) · [À propos](#à-propos-de-moi) · [Projets](#projets-publics-à-découvrir) · [Compétences](#technologies--outils) · [Certifications](#certifications) · [Statistiques](#statistiques-github)**
+**[Stage](#recherche-de-stage--2027) · [À propos](#à-propos-de-moi) · [Projets](#projets-publics-à-découvrir) · [Compétences](#technologies--outils) · [Parcours](#parcours) · [Certifications](#certifications) · [Statistiques](#statistiques-github)**
 
 </div>
 
@@ -103,6 +103,15 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 <img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" alt="Git, GitHub, VS Code et Unity" />
 
 </div>
+
+## Parcours
+
+| | Période | Formation & objectifs |
+|:--:|:--|:--|
+| ✓ | **2025 – 2026** | **B1 Informatique — IPSSI Bordeaux**<br />Fondamentaux du développement, des systèmes, des réseaux et de la cybersécurité.<br /><sub>Année terminée</sub> |
+| ● | **2026 – 2027** | **B2 Informatique — IPSSI Bordeaux**<br />Développement web, API, programmation orientée objet, virtualisation et automatisation.<br /><sub>En cours</sub> |
+| ○ | **2027 – 2028** | **B3 Développement & IA**<br />Approfondissement du développement d'applications et orientation vers l'intelligence artificielle.<br /><sub>Parcours envisagé</sub> |
+| ◎ | **À long terme** | **Intelligence artificielle & Big Data**<br />Poursuivre mes études et me spécialiser dans l'IA et les données.<br /><sub>Objectif professionnel</sub> |
 
 ## Certifications
 
