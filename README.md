@@ -6,10 +6,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=D%C3%A9veloppement+web+%26+API;Python+%26+automatisation;Linux+%26+infrastructures;Objectif+%3A+IA+%26+Big+Data" alt="Présentation animée" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ridder--OPS-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ridder-OPS)
-![Localisation](https://img.shields.io/badge/Bordeaux-France-0969DA?style=flat-square)
-![Formation](https://img.shields.io/badge/IPSSI-B2%20Informatique-238636?style=flat-square)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Quentin%20Godebert-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/quentingodebert/)
+[![Ouvrir mon profil GitHub](https://img.shields.io/badge/GitHub-Voir%20mon%20profil%20%E2%86%97-0969DA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ridder-OPS)
+[![Ouvrir mon profil LinkedIn](https://img.shields.io/badge/LinkedIn-Voir%20mon%20profil%20%E2%86%97-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/quentingodebert/)
+
+![Localisation](https://img.shields.io/badge/Bordeaux-France-6E7781?style=flat-square)
+![Formation](https://img.shields.io/badge/IPSSI-B2%20Informatique-6E7781?style=flat-square)
 
 ![Recherche de stage](https://img.shields.io/badge/Stage-Disponible%20d%C3%A8s%20le%205%20mai%202027-238636?style=flat-square)
 
@@ -65,10 +66,10 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 **ANSSI & CNIL**
 
-[![ANSSI - SecNumacadémie](https://img.shields.io/badge/ANSSI-SecNumacad%C3%A9mie-173B66?style=for-the-badge)](https://secnumacademie.gouv.fr/)
-[![CNIL - L'Atelier RGPD](https://img.shields.io/badge/CNIL-L%27Atelier%20RGPD-0063A6?style=for-the-badge)](https://atelier-rgpd.cnil.fr/)
+[![ANSSI - SecNumacadémie](https://img.shields.io/badge/ANSSI-SecNumacad%C3%A9mie%20%E2%86%97-173B66?style=for-the-badge)](https://secnumacademie.gouv.fr/)
+[![CNIL - L'Atelier RGPD](https://img.shields.io/badge/CNIL-L%27Atelier%20RGPD%20%E2%86%97-0063A6?style=for-the-badge)](https://atelier-rgpd.cnil.fr/)
 
-<sub>Formations validées en cybersécurité et protection des données.</sub>
+<sub>Formations validées en cybersécurité et protection des données. Les liens ↗ ouvrent les plateformes de formation.</sub>
 
 </div>
 
@@ -76,19 +77,19 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 | Projet | Description | Technologies |
 |:--|:--|:--|
-| [**Quizzeo**](https://github.com/Ridder-OPS/Projet_Web-Quizzeo) | Plateforme web de création et de gestion de quiz avec plusieurs rôles utilisateurs | PHP, MySQL, MVC |
-| [**TechSud — Cybersécurité**](https://github.com/Ridder-OPS/Projet_Cybersecurite-TechSud) | Audit et sécurisation d'une machine Linux, avec automatisation de contrôles | Linux, Python, SSH, UFW |
-| [**Les Ruines d'Itzamna**](https://github.com/Ridder-OPS/Projet_Unity-Ruines-de-Itzamna) | Jeu d'aventure 3D en équipe : exploration, pièges, ennemis et objets à collecter | Unity, C# |
-| [**Reversed Tower Defense**](https://github.com/Ridder-OPS/Projet_Unity_3D-Reversed_Tower_Defense) | Jeu 3D dans lequel le joueur évite des tourelles pour atteindre la sortie | Unity, C# |
+| [**Quizzeo ↗**](https://github.com/Ridder-OPS/Projet_Web-Quizzeo) | Plateforme web de création et de gestion de quiz avec plusieurs rôles utilisateurs | PHP, MySQL, MVC |
+| [**TechSud — Cybersécurité ↗**](https://github.com/Ridder-OPS/Projet_Cybersecurite-TechSud) | Audit et sécurisation d'une machine Linux, avec automatisation de contrôles | Linux, Python, SSH, UFW |
+| [**Les Ruines d'Itzamna ↗**](https://github.com/Ridder-OPS/Projet_Unity-Ruines-de-Itzamna) | Jeu d'aventure 3D en équipe : exploration, pièges, ennemis et objets à collecter | Unity, C# |
+| [**Reversed Tower Defense ↗**](https://github.com/Ridder-OPS/Projet_Unity_3D-Reversed_Tower_Defense) | Jeu 3D dans lequel le joueur évite des tourelles pour atteindre la sortie | Unity, C# |
 
 ## Statistiques GitHub
 
 <div align="center">
 
-[![Dépôts publics](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRidder-OPS&query=%24.public_repos&label=D%C3%A9p%C3%B4ts%20publics&style=for-the-badge&logo=github&color=0969DA)](https://github.com/Ridder-OPS?tab=repositories)
-[![Abonnés GitHub](https://img.shields.io/github/followers/Ridder-OPS?label=Abonn%C3%A9s&style=for-the-badge&logo=github&color=238636)](https://github.com/Ridder-OPS?tab=followers)
+[![Dépôts publics](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRidder-OPS&query=%24.public_repos&label=D%C3%A9p%C3%B4ts%20publics%20%E2%86%97&style=for-the-badge&logo=github&color=0969DA)](https://github.com/Ridder-OPS?tab=repositories)
+[![Abonnés GitHub](https://img.shields.io/github/followers/Ridder-OPS?label=Abonn%C3%A9s%20%E2%86%97&style=for-the-badge&logo=github&color=238636)](https://github.com/Ridder-OPS?tab=followers)
 
-[**Voir mon activité et mes contributions sur GitHub**](https://github.com/Ridder-OPS)
+[**Voir mon activité et mes contributions sur GitHub ↗**](https://github.com/Ridder-OPS)
 
 </div>
 
@@ -98,6 +99,6 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 ### Toujours en train d'apprendre, de construire et d'expérimenter.
 
-[**Voir tous mes dépôts GitHub**](https://github.com/Ridder-OPS?tab=repositories)
+[**Voir tous mes dépôts GitHub ↗**](https://github.com/Ridder-OPS?tab=repositories)
 
 </div>
