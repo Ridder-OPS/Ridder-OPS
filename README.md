@@ -82,19 +82,19 @@ J'apprends par la pratique : création d'applications web, développement d'API,
 
 <div align="center">
 
-**Langages, web & bases de données**
+<p><strong>Langages, web & bases de données</strong><br /><sub>────────────</sub></p>
 
 <img src="https://skillicons.dev/icons?i=python,js,php,cs,html,css,react,mysql&perline=8" alt="Python, JavaScript, PHP, C#, HTML, CSS, React et MySQL" />
 
 <sub>API REST • Programmation orientée objet • Architecture MVC • SQL</sub>
 
-**Systèmes, virtualisation & automatisation**
+<p><strong>Systèmes, virtualisation & automatisation</strong><br /><sub>────────────</sub></p>
 
 <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,windows,bash,docker&perline=6" alt="Linux, Debian, Ubuntu, Windows, Bash et Docker" />
 
 <sub>Windows Server • Active Directory • DNS / DHCP • Proxmox • VMware • VirtualBox</sub>
 
-**Outils de développement**
+<p><strong>Outils de développement</strong><br /><sub>────────────</sub></p>
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" alt="Git, GitHub, VS Code et Unity" />
 
