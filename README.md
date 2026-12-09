@@ -2,9 +2,9 @@
 
 # Salut, moi c'est Ridder !
 
-### Étudiant en informatique • Développement • Cybersécurité • IA
+### Étudiant en B2 Informatique • Développement & IA • Systèmes
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Passionn%C3%A9+par+la+tech;D%C3%A9veloppement+web+et+Python;Cybers%C3%A9curit%C3%A9+et+syst%C3%A8mes;Objectif+%3A+IA+%26+Big+Data" alt="Présentation animée" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=D%C3%A9veloppement+web+%26+API;Python+%26+automatisation;Linux+%26+infrastructures;Objectif+%3A+IA+%26+Big+Data" alt="Présentation animée" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ridder--OPS-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ridder-OPS)
 ![Localisation](https://img.shields.io/badge/Bordeaux-France-0969DA?style=flat-square)
@@ -16,23 +16,31 @@
 
 ## À propos de moi
 
-Je suis étudiant en **B2 Informatique à l'IPSSI Bordeaux**, avec un intérêt particulier pour le **développement**, la **cybersécurité** et les **systèmes et réseaux**.
+Je suis étudiant en **B2 Informatique à l'IPSSI Bordeaux**, avec un intérêt particulier pour le **développement logiciel**, le **développement web** et l'**intelligence artificielle**.
 
-J'aime apprendre par la pratique : développer des applications web, écrire des scripts Python, configurer des environnements Linux et Windows Server, ou encore concevoir des jeux avec Unity.
+J'apprends par la pratique : création d'applications web, développement d'API, programmation orientée objet, automatisation avec Python et Bash, administration de systèmes et virtualisation. Mes connaissances en cybersécurité complètent ce parcours.
 
-**Mon objectif :** poursuivre mon parcours vers une spécialisation en **intelligence artificielle et Big Data**.
+**Mon objectif :** poursuivre en B3 Développement & IA, puis me spécialiser en intelligence artificielle et Big Data.
 
 ## Technologies & outils
 
 <div align="center">
 
-**Langages & développement**
+**Langages, web & bases de données**
 
-<img src="https://skillicons.dev/icons?i=python,js,php,cs,html,css,mysql&perline=7" alt="Python, JavaScript, PHP, C#, HTML, CSS et MySQL" />
+<img src="https://skillicons.dev/icons?i=python,js,php,cs,html,css,react,mysql&perline=8" alt="Python, JavaScript, PHP, C#, HTML, CSS, React et MySQL" />
 
-**Systèmes, outils & environnements**
+<sub>API REST • Programmation orientée objet • Architecture MVC • SQL</sub>
 
-<img src="https://skillicons.dev/icons?i=linux,windows,bash,git,github,vscode,unity&perline=7" alt="Linux, Windows, Bash, Git, GitHub, VS Code et Unity" />
+**Systèmes, virtualisation & automatisation**
+
+<img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,windows,bash,docker&perline=6" alt="Linux, Debian, Ubuntu, Windows, Bash et Docker" />
+
+<sub>Windows Server • Active Directory • DNS / DHCP • Proxmox • VMware • VirtualBox</sub>
+
+**Outils de développement**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" alt="Git, GitHub, VS Code et Unity" />
 
 </div>
 
@@ -52,7 +60,12 @@ J'aime apprendre par la pratique : développer des applications web, écrire des
 
 </div>
 
-## Projets à découvrir
+| Organisme | Certification / formation validée |
+|:--|:--|
+| ANSSI | SecNumacadémie |
+| CNIL | L'Atelier RGPD |
+
+## Projets publics à découvrir
 
 | Projet | Description | Technologies |
 |:--|:--|:--|
@@ -60,7 +73,6 @@ J'aime apprendre par la pratique : développer des applications web, écrire des
 | [**TechSud — Cybersécurité**](https://github.com/Ridder-OPS/Projet_Cybersecurite-TechSud) | Audit et sécurisation d'une machine Linux, avec automatisation de contrôles | Linux, Python, SSH, UFW |
 | [**Les Ruines d'Itzamna**](https://github.com/Ridder-OPS/Projet_Unity-Ruines-de-Itzamna) | Jeu d'aventure 3D en équipe : exploration, pièges, ennemis et objets à collecter | Unity, C# |
 | [**Reversed Tower Defense**](https://github.com/Ridder-OPS/Projet_Unity_3D-Reversed_Tower_Defense) | Jeu 3D dans lequel le joueur évite des tourelles pour atteindre la sortie | Unity, C# |
-| [**Gestion de budget en Python**](https://github.com/Ridder-OPS/Gestion_De_Budget_En_Python) | Projet de gestion de budget | Python |
 
 ## Statistiques GitHub
 
