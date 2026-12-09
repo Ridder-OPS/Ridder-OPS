@@ -23,7 +23,7 @@
 ## Recherche de stage — 2027
 
 > [!TIP]
-> **Disponible dès le 5 mai 2027 · 4 mois minimum**
+> **Disponible dès le 5 mai 2027 · 2 à 6 mois**
 >
 > Je recherche un stage en développement informatique pour mettre mes compétences en pratique, contribuer à des projets concrets et progresser au sein d'une équipe technique.
 >
