@@ -33,10 +33,9 @@
 >
 > **Location:** Bordeaux and surrounding areas, open to remote opportunities.
 >
-> **My CVs (PDF)**
+> **My CV (PDF)**
 >
-> [![View my CV in French](https://img.shields.io/badge/CV-French%20%E2%86%97-0969DA?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/Ridder-OPS/Ridder-OPS/blob/main/cv/Quentin-Godebert-CV-FR.pdf)
-> [![View my CV in English](https://img.shields.io/badge/CV-English%20%E2%86%97-0969DA?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/Ridder-OPS/Ridder-OPS/blob/main/cv/Quentin-Godebert-CV-EN.pdf)
+> [![View my CV in English](https://img.shields.io/badge/CV-English%20%E2%86%97-0969DA?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/Ridder-OPS/Ridder-OPS/blob/main/cv/Quentin-Godebert-Resume.pdf)
 >
 > [**Contact me on LinkedIn**](https://www.linkedin.com/in/quentingodebert/) · [**Explore my projects**](#public-projects)
 
