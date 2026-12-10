@@ -33,9 +33,10 @@
 >
 > **Localisation :** Bordeaux et alentours, ouvert aux opportunités en télétravail.
 >
-> **Mes CV (PDF)**
+> **Mon CV (PDF)**
 >
 > [![Consulter mon CV en français](https://img.shields.io/badge/CV-Fran%C3%A7ais%20%E2%86%97-0969DA?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/Ridder-OPS/Ridder-OPS/blob/main/cv/Quentin-Godebert-CV.pdf)
+> 
 > [**Me contacter sur LinkedIn**](https://www.linkedin.com/in/quentingodebert/) · [**Découvrir mes projets**](#projets-publics-à-découvrir)
 
 ## À propos de moi
