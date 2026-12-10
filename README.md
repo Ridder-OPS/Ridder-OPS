@@ -35,9 +35,7 @@
 >
 > **Mes CV (PDF)**
 >
-> [![Consulter mon CV en français](https://img.shields.io/badge/CV-Fran%C3%A7ais%20%E2%86%97-0969DA?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/Ridder-OPS/Ridder-OPS/blob/main/cv/Quentin-Godebert-CV-FR.pdf)
-> [![View my CV in English](https://img.shields.io/badge/CV-English%20%E2%86%97-0969DA?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/Ridder-OPS/Ridder-OPS/blob/main/cv/Quentin-Godebert-CV-EN.pdf)
->
+> [![Consulter mon CV en français](https://img.shields.io/badge/CV-Fran%C3%A7ais%20%E2%86%97-0969DA?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/Ridder-OPS/Ridder-OPS/blob/main/cv/Quentin-Godebert-CV.pdf)
 > [**Me contacter sur LinkedIn**](https://www.linkedin.com/in/quentingodebert/) · [**Découvrir mes projets**](#projets-publics-à-découvrir)
 
 ## À propos de moi
